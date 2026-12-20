@@ -250,6 +250,7 @@ Click any category for its full, always-fresh ranked list on mrreviewai.com (sam
 | [ClickUp](https://clickup.com) | ⭐ 4.5 | Freemium | Project management with AI writing, summarization, and task automation. |
 | [Reclaim AI](https://reclaim.ai) | ⭐ 4.6 | Freemium | AI calendar assistant that auto-schedules tasks and protects focus time. |
 | [Otter.ai](https://otter.ai) | ⭐ 4.4 | Freemium | Real-time AI transcription and meeting notes for teams. |
+| [ReMynd](https://remyndai.com) | — | Freemium | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. |
 
 ## Research & Analytics
 
